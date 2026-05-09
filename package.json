@@ -15,7 +15,7 @@
     "secret:set": "wrangler secret put"
   },
   "dependencies": {
-    "hono": "^4.11.6",
+    "hono": "^4.12.18",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "marked": "^18.0.0",
